@@ -1,0 +1,250 @@
+.erp-screen-container {
+    padding: 24px;
+    background-color: "red"
+  }
+  
+  .erp-screen-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 16px;
+  }
+  
+  .erp-form {
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+
+  }
+  
+  .erp-space {
+    margin-bottom: 16px;
+  }
+  
+  .erp-form-item {
+    width: 200px;
+  }
+  
+  .erp-buttons {
+    margin-bottom: 16px;
+  }
+  
+  .erp-add-article-btn {
+    margin-top: 16px;
+  }
+  
+  .ant-select-selection {
+    height: 32px;
+    font-size: 14px;
+  }
+  
+  .ant-input {
+    height: 32px;
+  }
+  
+  .ant-picker {
+    height: 32px;
+  }
+  .erp-screen-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f0f2f5;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .erp-screen-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .erp-buttons {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+  }
+  
+  .erp-form {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+  }
+  
+  .ant-table {
+    margin-top: 20px;
+  }
+
+
+  /* style.css */
+
+.erp-screen-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.erp-screen-title {
+  text-align: center;
+  color: #fff;
+}
+
+.erp-buttons > .ant-btn {
+  margin-right: 10px;
+}
+
+.erp-form {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Ocultar todos os elementos exceto .print-area */
+  body * {
+    visibility: hidden;
+  }
+
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+
+  .print-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: calc(297mm - 40mm); /* Altura da página A4 menos as margens */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /* Estilos para o cabeçalho */
+  .print-header {
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Estilos para o conteúdo */
+  .print-content {
+    flex-grow: 1;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Estilos para o rodapé */
+  .print-footer {
+    text-align: center;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #000;
+    padding-top: 10px;
+  }
+
+  /* Ocultar elementos do Modal que não devem aparecer na impressão */
+  .ant-modal-footer,
+  .ant-btn {
+    display: none;
+  }
+}
+.erp-container {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.erp-title {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.erp-form-item input,
+.erp-form-item select {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.erp-form-item input:focus,
+.erp-form-item select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.erp-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.erp-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+
+/* Container do formulário */
+.erp-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título do formulário */
+.erp-title {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Estilo para os inputs */
+.erp-input {
+  width: 100%; /* Faz os inputs ocuparem toda a largura do contêiner */
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 8px; /* Adiciona um pouco de preenchimento */
+  margin-bottom: 16px; /* Espaçamento entre os inputs */
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Efeitos ao focar nos inputs */
+.erp-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Layout responsivo para inputs */
+@media (min-width: 768px) {
+  .erp-row {
+    display: flex; /* Utiliza flexbox para organizar os inputs */
+    flex-wrap: wrap; /* Permite que os itens se movam para a linha seguinte */
+    margin: -8px; /* Para compensar o padding dos filhos */
+  }
+
+  .erp-col {
+    flex: 1 1 25%; /* Cada coluna ocupará 25% da largura em telas grandes */
+    padding: 8px; /* Espaçamento entre colunas */
+  }
+}
+
+@media (max-width: 767px) {
+  .erp-col {
+    flex: 1 1 50%; /* Cada coluna ocupará 50% da largura em telas menores */
+  }
+}
+
+@media (max-width: 480px) {
+  .erp-col {
+    flex: 1 1 100%; /* Cada coluna ocupará 100% da largura em telas muito pequenas */
+  }
+}

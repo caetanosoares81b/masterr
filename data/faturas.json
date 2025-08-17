@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "codigoFornecedor": "FORN001",
+    "fornecedor": {
+      "nome": "Fornecedor A"
+    },
+    "usuario": {
+      "id": 1,
+      "nome": "João Silva",
+      "email": "joao.silva@example.com"
+    },
+    "dataEmissao": "2024-10-01",
+    "dataVencimento": "2024-10-30",
+    "tipoDocumento": "V",
+    "nrDocumento": "INV-1001",
+    "total": 1500,
+    "pendente": 0,
+    "statusPagamento": "PARCIAL",
+    "status": "PAGO"
+  },
+  {
+    "id": 2,
+    "codigoFornecedor": "FORN002",
+    "fornecedor": {
+      "nome": "Fornecedor B"
+    },
+    "usuario": {
+      "id": 2,
+      "nome": "Maria Oliveira",
+      "email": "maria.oliveira@example.com"
+    },
+    "dataEmissao": "2024-09-15",
+    "dataVencimento": "2024-10-15",
+    "tipoDocumento": "Recibo",
+    "nrDocumento": "REC-2001",
+    "total": 800,
+    "pendente": 0,
+    "statusPagamento": "TOTAL"
+  },
+  {
+    "id": 3,
+    "codigoFornecedor": "FORN003",
+    "fornecedor": {
+      "nome": "Fornecedor C"
+    },
+    "usuario": {
+      "id": 3,
+      "nome": "Pedro Santos",
+      "email": "pedro.santos@example.com"
+    },
+    "dataEmissao": "2024-08-20",
+    "dataVencimento": "2024-09-20",
+    "tipoDocumento": "V",
+    "nrDocumento": "INV-3001",
+    "total": 1200,
+    "pendente": 0,
+    "statusPagamento": "PENDENTE",
+    "status": "PAGO"
+  }
+]

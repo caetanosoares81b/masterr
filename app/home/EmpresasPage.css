@@ -1,0 +1,91 @@
+/* Efeito de vidro no contêiner principal */
+.empresas-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(145deg, #1e1e2f, #2a2a44);
+    overflow: hidden;
+  }
+  
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(20px);
+    padding: 2rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* Animações suaves */
+  .fade-in {
+    animation: fadeIn 1.2s ease-in-out;
+  }
+  
+  .fade-in-up {
+    animation: fadeInUp 1.2s ease-in-out;
+  }
+  
+  /* Keyframes */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Estilo dos Cards */
+  .empresa-card {
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .empresa-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Estilo da Imagem */
+  .empresa-image {
+    border-radius: 16px 16px 0 0;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  /* Estado vazio */
+  .empty-state {
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  .empty-state button {
+    background: linear-gradient(145deg, #007aff, #0051a8);
+    color: white;
+    border-radius: 8px;
+    padding: 0.8rem 2rem;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease;
+  }
+  
+  .empty-state button:hover {
+    background: linear-gradient(145deg, #0051a8, #007aff);
+  }
+  

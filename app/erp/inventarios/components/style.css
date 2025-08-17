@@ -1,0 +1,158 @@
+.erp-screen-container {
+    padding: 24px;
+    background-color: "red"
+  }
+  
+  .erp-screen-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 16px;
+  }
+  
+  .erp-form {
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+
+  }
+  
+  .erp-space {
+    margin-bottom: 16px;
+  }
+  
+  .erp-form-item {
+    width: 200px;
+  }
+  
+  .erp-buttons {
+    margin-bottom: 16px;
+  }
+  
+  .erp-add-article-btn {
+    margin-top: 16px;
+  }
+  
+  .ant-select-selection {
+    height: 32px;
+    font-size: 14px;
+  }
+  
+  .ant-input {
+    height: 32px;
+  }
+  
+  .ant-picker {
+    height: 32px;
+  }
+  .erp-screen-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f0f2f5;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .erp-screen-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .erp-buttons {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+  }
+  
+  .erp-form {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+  }
+  
+  .ant-table {
+    margin-top: 20px;
+  }
+
+
+  /* style.css */
+
+.erp-screen-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.erp-screen-title {
+  text-align: center;
+  color: #fff;
+}
+
+.erp-buttons > .ant-btn {
+  margin-right: 10px;
+}
+
+.erp-form {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Ocultar todos os elementos exceto .print-area */
+  body * {
+    visibility: hidden;
+  }
+
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+
+  .print-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: calc(297mm - 40mm); /* Altura da página A4 menos as margens */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /* Estilos para o cabeçalho */
+  .print-header {
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Estilos para o conteúdo */
+  .print-content {
+    flex-grow: 1;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Estilos para o rodapé */
+  .print-footer {
+    text-align: center;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #000;
+    padding-top: 10px;
+  }
+
+  /* Ocultar elementos do Modal que não devem aparecer na impressão */
+  .ant-modal-footer,
+  .ant-btn {
+    display: none;
+  }
+}

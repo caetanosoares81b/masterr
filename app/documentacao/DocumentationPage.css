@@ -1,0 +1,73 @@
+/* DocumentationPage.css */
+.header-custom {
+    background: #fff;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .header-title {
+    margin: 0 !important; /* Important to overwrite antd margin */
+  }
+  
+  
+  .header-menu {
+    margin-left: auto;
+  }
+  
+  
+  .sider-custom {
+    background: #fff;
+  }
+  
+  .content-custom {
+    background: #fff;
+    padding: 24px;
+    min-height: 280px;
+  }
+  
+  
+  .section-custom {
+    margin-bottom: 40px;
+  }
+  
+  .section-title {
+      margin-bottom: 16px !important;
+  }
+  .section-subtitle {
+        margin-top: 20px !important;
+       margin-bottom: 10px !important;
+  }
+  
+  .section-paragraph {
+    margin-bottom: 16px;
+  }
+  
+  .section-list {
+      margin-left: 20px;
+      margin-bottom: 20px;
+  }
+  
+  .code-block {
+      background-color: #f0f2f5;
+      padding: 16px;
+      border-radius: 5px;
+      overflow-x: auto;
+      white-space: pre;
+  }
+  
+  
+  .card-custom {
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card-custom .ant-card-head-title {
+    font-size: 1.2em;
+    font-weight: 600;
+  }
+  
+  .card-custom p {
+      margin-bottom: 16px;
+  }

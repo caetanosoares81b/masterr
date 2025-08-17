@@ -1,0 +1,30 @@
+[
+    {
+      "id": 1,
+      "faturaId": 1,
+      "codigo": "ART001",
+      "artigo": "Produto 1",
+      "valorTotal": 1000.00,
+      "desconto": 10,
+      "quantidade": 1
+    },
+    {
+      "id": 2,
+      "faturaId": 1,
+      "codigo": "ART002",
+      "artigo": "Produto 2",
+      "valorTotal": 500.00,
+      "desconto": 0,
+      "quantidade": 1
+    },
+    {
+      "id": 3,
+      "faturaId": 2,
+      "codigo": "ART003",
+      "artigo": "Serviço 1",
+      "valorTotal": 800.00,
+      "desconto": 0,
+      "quantidade": 1
+    }
+  ]
+  

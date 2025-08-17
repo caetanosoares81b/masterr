@@ -1,0 +1,36 @@
+.triangle-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  
+  .triangle-spinner div {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 20px 20px 0 20px;
+    border-color: #1890ff transparent transparent transparent;
+    animation: spin 1.2s linear infinite;
+    margin: 4px;
+  }
+  
+  .triangle-spinner div:nth-child(2) {
+    border-color: #52c41a transparent transparent transparent;
+    animation-delay: -0.4s;
+  }
+  
+  .triangle-spinner div:nth-child(3) {
+    border-color: #fa541c transparent transparent transparent;
+    animation-delay: -0.8s;
+  }
+  
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
